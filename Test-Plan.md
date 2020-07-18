@@ -17,10 +17,12 @@ Misją procesu testowego dla strony nopcommerce jest:
 - testy regresywne
 - testy użyteczności
 - testy bezpieczeństwa
+
 3. Podejście do testów
 - Testy API – będą wykonane manualnie za pomocą programu POSTMAN
 - Testy funkcjonalne będą przeprowadzone w ramach sprintów. Każda historyjka będzie przetestowana poprzez wykonanie przypadków testowych
 - Testy kompatybilności zostaną przeprowadzone na najbardziej popularnych przeglądarkach (Chrome, Firefox, Opera) w celu potwierdzenia poprawności działania strony
+
 4. Kryteria wejścia, wyjścia
 	a) kryteria wejścia – elementy, które muszą zostać spełnione, aby rozpocząć testowanie:
 		- dostępne środowisko testowe
@@ -35,15 +37,18 @@ Misją procesu testowego dla strony nopcommerce jest:
 W trakcie testów przygotowane zostaną metryki:
 	- przypadki testowe
 	- błędy wg priorytetu
+
 6. Rezultaty testów
 W ramach testów dostarczone zostaną:
 	- lista przypadków testowych
 	- lista błędów
 	- raport z testów
+
 7. Narzędzia:
 •	Zarządzanie testami: Jira
 •	Zarządzanie defektami: TestRail
 •	Testy API – Postman
+
 8. Zarządzanie defektami
 a) zgłoszenie błędu
 Każde zgłoszenie błędu będzie zawierać następujące informacje potrzebne do jego zreprodukowania oraz poprawienia:
@@ -56,6 +61,7 @@ Każde zgłoszenie błędu będzie zawierać następujące informacje potrzebne 
 - tagi
 b) zasady retestowania błędów
 W pierwszej kolejności będą realizowane zadania związane z retestowaniem błędów o najwyższym priorytecie niż testowanie nowych funkcjonalności. Wszystkie błędy zgłoszone w ramach User Story powinny być przetestowane w tym samym sprincie.
+
 9. Role i odpowiedzialności	
 	- Test Manager:
 	- Quality Engineer:
