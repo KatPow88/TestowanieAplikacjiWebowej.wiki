@@ -60,9 +60,8 @@ W pierwszej kolejności będą realizowane zadania związane z retestowaniem bł
 	- Test Manager:
 	- Quality Engineer:
 10. Ryzyka
+
 • Projektowe:
 - brak czasu i budżetu na przeprowadzenie testów niefunkcjonalnych np. wydajnościowych, przeciążeniowych
 
 • Produktowe:
-
-
