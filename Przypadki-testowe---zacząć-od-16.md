@@ -11,7 +11,7 @@ Wszystkie niezbędne informacje są wypełnione w formularzu
 4. Wciśnij przycisk akceptacji
 
 **Oczekiwany rezultat**
-użytkownik otrzyma powiadomienie o poprawnej rejestracji
+Użytkownik otrzyma powiadomienie o poprawnej rejestracji
 
 2.
 **Sprawdzenie pasku nawigacji**
