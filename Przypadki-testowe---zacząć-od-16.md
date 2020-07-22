@@ -1,177 +1,208 @@
 1.
 Tworzenie nowego użytkownika
 
-Warunki wstępne wypełnienie wszystkich niezbędnych informacji w formularzu
+**Warunki wstępne **
+Wszystkie niezbędne informacje są wypełnione w formularzu
 
-Kroki nawigacja do "Sing in" wciśnij przycisk "Create a new user" wypełnij wszystkie niezbędne informacje w formularzu wciśnij przycisk akceptacji
+**Kroki**
+1. Nawiguj do "Sing in" 
+2. Wciśnij przycisk "Create a new user" 
+3. Wypełnij wszystkie niezbędne informacje w formularzu 
+4. Wciśnij przycisk akceptacji
 
-Oczekiwany rezultat
+**Oczekiwany rezultat**
 użytkownik otrzyma powiadomienie o poprawnej rejestracji
 
 2.
 Sprawdzenie pasku nawigacji
 
-Warunki wstępne
+**Warunki wstępne**
 
-Kroki Otwórz stronę internetową sklepu Znajdź pasek nawigacyjny Sprawdzenie czy widoczne są sekcje: MEN, WOMEN, DRESSES, T-SHIRTS
+**Kroki **
+1. Otwórz stronę internetową sklepu 
+2. Znajdź pasek nawigacyjny 
+3. Sprawdź czy widoczne są sekcje: MEN, WOMEN, DRESSES, T-SHIRTS
 
-Oczekiwany rezultat
+**Oczekiwany rezultat**
 Na stronie są widoczne sekcje: MEN, WOMEN, DRESSES, T-SHIRTS
 
 3.
 Usuwanie dodanego produktu z koszyka
 
-Warunki wstępne Otworzone okno koszyka Jeden produkt powinien już znajdować się w koszyku
+**Warunki wstępne **
+1. Otworzone okno koszyka 
+2. Jeden produkt powinien już znajdować się w koszyku
 
-Kroki Kliknij na produkt w koszyku Kliknij usuń z koszyka
+Kroki:
+1. Kliknij na produkt w koszyku 
+2. Kliknij usuń z koszyka
 
-Oczekiwany rezultat
+**Oczekiwany rezultat**
 Produkt powinien zostać usunięty z koszyka. W menu i w sub-menu widget koszyka powinien pokazywać cyfrę 0.
 
 4.
 Przechodzenie do realizacji zamówienia
 
-Warunki wstępne Użytkownik znajduje się na stronie internetowej sklepu W koszyku znajdują się produkty
+**Warunki wstępne **
+Użytkownik znajduje się na stronie internetowej sklepu W koszyku znajdują się produkty
 
-Kroki: Wskazać koszyk kursorem Wybrać opcję "Proceed to checkout"
+**Kroki: **
+1. Wskaż koszyk kursorem 
+2. Wybierz opcję "Proceed to checkout"
 
-Oczekiwany rezultat
+**Oczekiwany rezultat**
 Użytkownik przechodzi do realizacji zamówienia
 
 5.
-5.1 Nawigacja po stronie
+Nawigacja po stronie
 
-Warunki wstępne 
+**Warunki wstępne **
 Użytkownik znajduje się na stronie.
 
-Kroki: 
-1. Kliknięcie linku lub przycisku na stronie. Przeniesienie po kliknięciu w link lub przycisk.
+**Kroki: **
+1. Kliknij dowolny link lub przycisk na stronie. 
 
-Oczekiwany rezultat
-Po kliknięciu w link lub przycisk powinno przekierować na odpowiednie miejsce strony lub na odpowiednie zakładki strony.
+**Oczekiwany rezultat**
+Po kliknięciu w link lub przycisk, powinno przekierować na odpowiednie miejsce strony lub na odpowiednie zakładki strony.
 
 6. 
 Porównywanie produktów
 
-Warunki wstępne
+**Warunki wstępne**
 Użytkownik przegląda produkty z określonej kategorii.
 
-Najedź kursorem na jeden z artykułów.
-Kliknij w przycisk "Add to compare"
-W ten sam sposób dodaj kolejny artykuł.
-Kliknij przycisk "compare"
+**Kroki:**
+1. Najedź kursorem na jeden z artykułów.
+2. Kliknij w przycisk "Add to compare"
+3. W ten sam sposób dodaj kolejny artykuł.
+4. Kliknij przycisk "compare"
 
-Oczekiwany rezultat
+**Oczekiwany rezultat**
 Użytkownik zostaje przeniesiony na stronę porównania wybranych przez niego produktów.
 
 7. 
 Walidacja formularzu nowego użytkownika
 
-Warunki wstępne
+**Warunki wstępne**
 strona rejestracji nowego użytkownika
 
-Kroki:
-przejdź do rejestracji nowego użytkownika
-wypełnij wszystkie pola w formularzu
-zmień część pól na niezgodne z założeniem formularzu
-wciśnij przycisk kontynuacji rejestracji
+**Kroki:**
+1. Przejdź do rejestracji nowego użytkownika
+2. wypełnij wszystkie pola w formularzu
+3. Zmień część pól na niezgodne z założeniem formularzu
+4. Wciśnij przycisk kontynuacji rejestracji
 
-Oczekiwany rezultat
-użytkownik powinien otrzymać informacje o niepoprawnie wypełnionym formularzu
+**Oczekiwany rezultat**
+Użytkownik powinien otrzymać informacje o niepoprawnie wypełnionym formularzu
 
 8. 
 Sprawdzenie sub-menu
 
-Kroki:
-1. Otwórz stronę internetową sklepu.
-2. Wskaż kursorem na jedną z sekcji menu
+**Warunki wstępne**
+Użytkownik znajduje się na stronie głównej sklepu
 
-Oczekiwany rezultat
+**Kroki:**
+1. Wskaż kursorem na jedną z sekcji menu
+
+**Oczekiwany rezultat**
 Menu rozwinęło się pokazując dodatkowe opcje (sub-menu)
 
 9. 
 Dodawanie produktu do koszyka
 
-Warunki wstępne
+**Warunki wstępne**
 Użytkownik powinien znajdować się na stronie głównej
 
-Kroki:
+**Kroki:**
 1. Kliknij w sekcję WOMEN
 2. Wybierz dowolny produkt
 3. Dodaj go do koszyka naciskając odpowiedni przycisk
 
-Oczekiwany rezultat
+**Oczekiwany rezultat**
 Produkt powinien zostać dodany do koszyka. Widget powinien wyświetlać liczbę dodanych produktów do koszyka.
 
 10.
 Autoryzacja zamówienia przez niezalogowanego użytkownika
 
-Warunki wstępne
+**Warunki wstępne**
 Użytkownik znajduje się na stronie internetowej sklepu
 Użytkownik nie jest zalogowany
-
-Kroki:
 W koszyku znajdują się produkty
-Kliknąć przycisk "Proceed to checkout"
 
-Oczekiwany rezultat
+**Kroki:**
+1. Kliknij przycisk "Proceed to checkout"
+
+**Oczekiwany rezultat**
 Pojawia się sekcja Sign In
 
 11.
-1.2 Sprawdzenie przekierowania do sekcji strony
+Sprawdzenie przekierowania do sekcji strony
 
-Kroki:
-Otwórz stronę internetową sklepu.
-Wskaż kursorem na jedną z sekcji menu
-Naciśnij wybraną pozycję w menu w celu otwarcia strony z wybraną sekcją.
+**Kroki:**
+1. Otwórz stronę internetową sklepu.
+2. Wskaż kursorem na jedną z sekcji menu
+3. Naciśnij wybraną pozycję w menu w celu otwarcia strony z wybraną sekcją.
 
-Oczekiwany rezultat
+**Oczekiwany rezultat**
 Przekierowano użytkownika do wybranej sekcji strony.
 
 12.
 Przejście do realizacji zamówienia
 
-Warunki wstępne
+**Warunki wstępne**
 Użytkownik powinien znajdować się na stronie głównej
 W koszyku znajduje się jeden produkt
 
-Kroki:
+**Kroki:**
 Najedź kursorem na widget koszyka
 Kliknij przycisk "Check out"
 Kliknij w opcję "Proceed to checkout"
 
-Oczekiwany rezultat
+**Oczekiwany rezultat**
 Użytkownik powinien zostać przekierowany na stronę realizacji zamówienia
 
 13. 
 Autoryzacja zamówienia przez zalogowanego użytkownika
 
+**Warunki wstępne**
 Użytkownik znajduje się na stronie internetowej sklepu
 Użytkownik jest zalogowany
 W koszyku znajdują się produkty
-Kliknąć przycisk "Proceed to checkout"
+
+**Kroki:**
+1. Kliknij przycisk "Proceed to checkout"
+
+**Oczekiwany rezultat**
 Użytkownik zostaje przeniesiony do sekcji wyboru adresu i sposobu wysyłki
 
 14.
 Logowanie istniejącego użytkownika
 
+**Warunki wstępne**
 posiadanie konta użytkownika (login + hasło)
-nawiguj do strony logowania
-wpisz poprawny login
-wpisz poprawne hasło
-wciśnij przycisk logowania
-użytkownik zostanie przekierowany do strony startowej
-w miejscu przycisku logowania pojawi się przycisk wylogowania
-użytkownik otrzyma możliwość nawigacji po własnym profilu
+
+**Kroki:**
+1. Nawiguj do strony logowania
+2. Wpisz poprawny login
+3. Wpisz poprawne hasło
+4. Wciśnij przycisk logowania
+
+**Oczekiwany rezultat**
+Użytkownik zostanie przekierowany do strony startowej. W miejscu przycisku logowania pojawi się przycisk wylogowania. Użytkownik otrzyma możliwość nawigacji po własnym profilu.
 
 15.
 Wybór domyślnego adresu wysyłki
 
+**Warunki wstępne**
 Użytkownik znajduje się na stronie internetowej sklepu
 Użytkownik jest zalogowany
 W koszyku znajdują się produkty
-Kliknąć przycisk "Proceed to chceckout"
-Kliknać przycisk "Proceed to shipment"
+
+**Kroki:**
+1. Kliknij przycisk "Proceed to chceckout"
+2. Kliknij przycisk "Proceed to shipment"
+
+**Oczekiwany rezultat**
 Wyświetli się domyślny adres wysyłki podany przy tworzeniu konta
 Użytkownik zostanie przeniesiony na stronę wyboru sposobu płatności
 
