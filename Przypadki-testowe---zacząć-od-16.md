@@ -1,5 +1,5 @@
 1.
-Tworzenie nowego użytkownika
+**Tworzenie nowego użytkownika**
 
 **Warunki wstępne **
 Wszystkie niezbędne informacje są wypełnione w formularzu
@@ -14,11 +14,11 @@ Wszystkie niezbędne informacje są wypełnione w formularzu
 użytkownik otrzyma powiadomienie o poprawnej rejestracji
 
 2.
-Sprawdzenie pasku nawigacji
+**Sprawdzenie pasku nawigacji**
 
 **Warunki wstępne**
 
-**Kroki **
+**Kroki**
 1. Otwórz stronę internetową sklepu 
 2. Znajdź pasek nawigacyjny 
 3. Sprawdź czy widoczne są sekcje: MEN, WOMEN, DRESSES, T-SHIRTS
@@ -27,13 +27,13 @@ Sprawdzenie pasku nawigacji
 Na stronie są widoczne sekcje: MEN, WOMEN, DRESSES, T-SHIRTS
 
 3.
-Usuwanie dodanego produktu z koszyka
+**Usuwanie dodanego produktu z koszyka**
 
-**Warunki wstępne **
+**Warunki wstępne**
 1. Otworzone okno koszyka 
 2. Jeden produkt powinien już znajdować się w koszyku
 
-Kroki:
+**Kroki:**
 1. Kliknij na produkt w koszyku 
 2. Kliknij usuń z koszyka
 
@@ -41,12 +41,12 @@ Kroki:
 Produkt powinien zostać usunięty z koszyka. W menu i w sub-menu widget koszyka powinien pokazywać cyfrę 0.
 
 4.
-Przechodzenie do realizacji zamówienia
+**Przechodzenie do realizacji zamówienia**
 
-**Warunki wstępne **
+**Warunki wstępne**
 Użytkownik znajduje się na stronie internetowej sklepu W koszyku znajdują się produkty
 
-**Kroki: **
+**Kroki:**
 1. Wskaż koszyk kursorem 
 2. Wybierz opcję "Proceed to checkout"
 
@@ -54,19 +54,19 @@ Użytkownik znajduje się na stronie internetowej sklepu W koszyku znajdują si�
 Użytkownik przechodzi do realizacji zamówienia
 
 5.
-Nawigacja po stronie
+**Nawigacja po stronie**
 
-**Warunki wstępne **
+**Warunki wstępne**
 Użytkownik znajduje się na stronie.
 
-**Kroki: **
+**Kroki:**
 1. Kliknij dowolny link lub przycisk na stronie. 
 
 **Oczekiwany rezultat**
 Po kliknięciu w link lub przycisk, powinno przekierować na odpowiednie miejsce strony lub na odpowiednie zakładki strony.
 
 6. 
-Porównywanie produktów
+**Porównywanie produktów**
 
 **Warunki wstępne**
 Użytkownik przegląda produkty z określonej kategorii.
@@ -81,7 +81,7 @@ Użytkownik przegląda produkty z określonej kategorii.
 Użytkownik zostaje przeniesiony na stronę porównania wybranych przez niego produktów.
 
 7. 
-Walidacja formularzu nowego użytkownika
+**Walidacja formularzu nowego użytkownika**
 
 **Warunki wstępne**
 strona rejestracji nowego użytkownika
@@ -96,7 +96,7 @@ strona rejestracji nowego użytkownika
 Użytkownik powinien otrzymać informacje o niepoprawnie wypełnionym formularzu
 
 8. 
-Sprawdzenie sub-menu
+**Sprawdzenie sub-menu**
 
 **Warunki wstępne**
 Użytkownik znajduje się na stronie głównej sklepu
@@ -108,7 +108,7 @@ Użytkownik znajduje się na stronie głównej sklepu
 Menu rozwinęło się pokazując dodatkowe opcje (sub-menu)
 
 9. 
-Dodawanie produktu do koszyka
+**Dodawanie produktu do koszyka**
 
 **Warunki wstępne**
 Użytkownik powinien znajdować się na stronie głównej
@@ -122,7 +122,7 @@ Użytkownik powinien znajdować się na stronie głównej
 Produkt powinien zostać dodany do koszyka. Widget powinien wyświetlać liczbę dodanych produktów do koszyka.
 
 10.
-Autoryzacja zamówienia przez niezalogowanego użytkownika
+**Autoryzacja zamówienia przez niezalogowanego użytkownika**
 
 **Warunki wstępne**
 Użytkownik znajduje się na stronie internetowej sklepu
@@ -136,7 +136,7 @@ W koszyku znajdują się produkty
 Pojawia się sekcja Sign In
 
 11.
-Sprawdzenie przekierowania do sekcji strony
+**Sprawdzenie przekierowania do sekcji strony**
 
 **Kroki:**
 1. Otwórz stronę internetową sklepu.
@@ -147,7 +147,7 @@ Sprawdzenie przekierowania do sekcji strony
 Przekierowano użytkownika do wybranej sekcji strony.
 
 12.
-Przejście do realizacji zamówienia
+**Przejście do realizacji zamówienia**
 
 **Warunki wstępne**
 Użytkownik powinien znajdować się na stronie głównej
@@ -162,7 +162,7 @@ Kliknij w opcję "Proceed to checkout"
 Użytkownik powinien zostać przekierowany na stronę realizacji zamówienia
 
 13. 
-Autoryzacja zamówienia przez zalogowanego użytkownika
+**Autoryzacja zamówienia przez zalogowanego użytkownika**
 
 **Warunki wstępne**
 Użytkownik znajduje się na stronie internetowej sklepu
@@ -176,7 +176,7 @@ W koszyku znajdują się produkty
 Użytkownik zostaje przeniesiony do sekcji wyboru adresu i sposobu wysyłki
 
 14.
-Logowanie istniejącego użytkownika
+**Logowanie istniejącego użytkownika**
 
 **Warunki wstępne**
 posiadanie konta użytkownika (login + hasło)
@@ -191,7 +191,7 @@ posiadanie konta użytkownika (login + hasło)
 Użytkownik zostanie przekierowany do strony startowej. W miejscu przycisku logowania pojawi się przycisk wylogowania. Użytkownik otrzyma możliwość nawigacji po własnym profilu.
 
 15.
-Wybór domyślnego adresu wysyłki
+**Wybór domyślnego adresu wysyłki**
 
 **Warunki wstępne**
 Użytkownik znajduje się na stronie internetowej sklepu
