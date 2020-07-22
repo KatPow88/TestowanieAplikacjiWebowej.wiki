@@ -1,7 +1,7 @@
 1.
 **Tworzenie nowego użytkownika**
 
-**Warunki wstępne **
+**Warunki wstępne**
 Wszystkie niezbędne informacje są wypełnione w formularzu
 
 **Kroki**
