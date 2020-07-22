@@ -1,1 +1,1 @@
-Welcome to the TestowanieAplikacjiWebowej wiki!
+Projekt strony e-commerce http://automationpractice.com/
