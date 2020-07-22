@@ -1,1 +1,0 @@
-Projekt strony e-commerce http://automationpractice.com/
